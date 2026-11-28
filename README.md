@@ -20,6 +20,8 @@ Introducció al git part 2
 | Notifications | Sistema d'avisos automàtics per informar els usuaris de novetats. | Pending |
 | Dark Mode | Opció per activar el mode fosc de la interfície. | Completed |
 
+El nostre projecte té com a objectiu desenvolupar una aplicació innovadora que ofereixi una **experiència d'usuari intuïtiva i eficient**. És especialment important garantir la **seguretat de les dades** i el bon funcionament de totes les funcionalitats. *La col·laboració i la comunicació entre els membres de l'equip* són essencials per aconseguir els objectius establerts. Per gestionar les versions del projecte, utilitzem ordres com ``git commit` per desar els canvis i git push per pujar-los al repositori.
+
 # Installation
 
 
