@@ -10,6 +10,7 @@ Introducció al git part 2
 - [License](#license)
 
 # Introduction
+![Project Logo](images/logo.webp).
 
 # Features
 
