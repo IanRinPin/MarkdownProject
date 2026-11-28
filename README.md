@@ -11,6 +11,7 @@ Introducció al git part 2
 
 # Introduction
 ![Project Logo](images/logo.webp)
+Nova Línia
 
 # Features
 | Features | Description | Status |
