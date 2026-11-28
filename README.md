@@ -1,5 +1,6 @@
 # Markdown and Git Homework
-Introducció al git part 2
+Introducció al git part 2  
+[Git Documentation](https://git-scm.com/docs)
 
 ## Table of Contents
 - [Introduction](Introduction/)
