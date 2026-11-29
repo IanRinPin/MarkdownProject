@@ -1,0 +1,118 @@
+commit c9eb76f67f6f4d7257471561ed8c74c3144091d1
+Merge: 94a3165 595fa5a
+Author: IanRinPin <ianrinpin@iespoblenou.org>
+Date:   Sun Nov 29 19:39:03 2026 +0100
+
+    Merge pull request #2 from IanRinPin/feature/1-contribution-guidelines
+    
+    Add contribution guidelines
+
+commit 595fa5ac2965a15f2647f0d06d1e381ff4d98fe4
+Author: IanRinPin <ianrinpin@iespoblenou.org>
+Date:   Sun Nov 29 19:26:02 2026 +0100
+
+    Add contribution guidelines
+
+ CONTRIBUTING.md | 87 +++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 1 file changed, 87 insertions(+)
+
+commit 94a3165352df3bac4e615139d54cd0932fd5d373
+Author: IanRinPin <ianrinpin@iespoblenou.org>
+Date:   Sun Nov 29 18:49:20 2026 +0100
+
+    Add validation 1 file
+
+ validation1.txt | Bin 0 -> 5048 bytes
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+
+commit 27e7746fb83295e317ba0afed8871b51e6915894
+Author: IanRinPin <ianrinpin@iespoblenou.org>
+Date:   Sat Nov 28 20:45:04 2026 +0100
+
+    Update Introduction of README.md
+
+ README.md | 1 +
+ 1 file changed, 1 insertion(+)
+
+commit 177f125fcefd5e11b042111cbe1ec63a9fce3b22
+Author: IanRinPin <ianrinpin@iespoblenou.org>
+Date:   Sat Nov 28 19:59:57 2026 +0100
+
+    Merge add-license branch into main
+
+ LICENSE.md | 21 +++++++++++++++++++++
+ README.md  | 16 +++++++++++++++-
+ 2 files changed, 36 insertions(+), 1 deletion(-)
+
+commit 936f626109331c30dd1cb80bda3744a4e0f42d83
+Author: IanRinPin <ianrinpin@iespoblenou.org>
+Date:   Sat Nov 28 19:33:28 2026 +0100
+
+    Enhance README with formatting
+
+ README.md | 2 ++
+ 1 file changed, 2 insertions(+)
+
+commit 0d6ccc10a7cadcf16629a2357672e8074bf5b64a
+Author: IanRinPin <ianrinpin@iespoblenou.org>
+Date:   Sat Nov 28 19:05:28 2026 +0100
+
+    Add feature list table to README
+
+ README.md | 9 ++++++++-
+ 1 file changed, 8 insertions(+), 1 deletion(-)
+
+commit 9be5b235c066fd9ea1ec3071a344c0bb40268914
+Author: IanRinPin <ianrinpin@iespoblenou.org>
+Date:   Sat Nov 28 13:07:07 2026 +0100
+
+    Add project logo to README
+
+ README.md        |   1 +
+ images/logo.webp | Bin 0 -> 26552 bytes
+ 2 files changed, 1 insertion(+)
+
+commit d1825631bec2d3222b8acc8fb5248acd14ad7f04
+Author: IanRinPin <ianrinpin@iespoblenou.org>
+Date:   Sat Nov 28 12:52:13 2026 +0100
+
+    Add sections to README
+
+ README.md | 20 +++++++++++++++-----
+ 1 file changed, 15 insertions(+), 5 deletions(-)
+
+commit 440e81a7491755a8feeb2c23b2aa1701ee184e96
+Author: IanRinPin <ianrinpin@iespoblenou.org>
+Date:   Sat Nov 28 12:23:57 2026 +0100
+
+    Add hyperlinks to README
+
+ README.md | 3 ++-
+ 1 file changed, 2 insertions(+), 1 deletion(-)
+
+commit 4a4615688f73c318e081e8f830d54b43948ba62f
+Author: IanRinPin <ianrinpin@iespoblenou.org>
+Date:   Sat Nov 28 12:17:31 2026 +0100
+
+    Add Table of Contents to README
+
+ README.md | 9 ++++++++-
+ 1 file changed, 8 insertions(+), 1 deletion(-)
+
+commit b783a165b4dfc419195ad2495e0bbc311d0057a9
+Author: IanRinPin <ianrinpin@iespoblenou.org>
+Date:   Sat Nov 28 12:01:29 2026 +0100
+
+    Add README with project introduction
+
+ README.md | 2 ++
+ 1 file changed, 2 insertions(+)
+
+commit e65ebf8bfeca4abad764fd04b6a3ccc4b3c89f85
+Author: IanRinPin <ianrinpin@iespoblenou.org>
+Date:   Sat Nov 28 11:50:30 2026 +0100
+
+    Initial commit with .gitignore
+
+ .gitignore | 2 ++
+ 1 file changed, 2 insertions(+)
